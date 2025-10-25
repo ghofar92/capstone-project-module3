@@ -13,7 +13,7 @@ Dengan model prediktif ini, hotel dapat mengantisipasi potensi pembatalan dan me
 ---
 
 ## Dataset
-Dataset yang digunakan berasal dari **Hotel Booking Demand Dataset** (publik, sering digunakan untuk studi akademik).  
+Dataset yang digunakan berasal dari **Hotel Booking Demand Dataset**.  
 Terdiri dari 83.573 baris dan 11 fitur utama, di antaranya:
 - `country` – Negara asal tamu
 - `market_segment` – Sumber pemesanan (Online TA, Corporate, dll)
